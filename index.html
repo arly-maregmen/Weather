@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="header">
+
+            <div>
+                <h1>Weather</h1>
+                <p>Check the weather anywhere in the world</p>
+            </div>
+
+        </header>
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                >
+
+                <button id="searchBtn">
+                    Search
+                </button>
+
+            </div>
+
+        </section>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading weather...</p>
+        </div>
+
+
+        
+        <div id="error" class="error hidden"></div>
+
+        <main id="weatherContent" class="weather-content hidden">
+
+            
+            <section class="current-weather">
+
+                <div class="location">
+
+                    <h2 id="cityName">
+                        Manila, Philippines
+                    </h2>
+
+                    <p id="date">
+                        Loading date...
+                    </p>
+
+                </div>
+
+
+                <div class="main-weather">
+
+                    <div
+                        id="weatherIcon"
+                        class="weather-icon"
+                    >
+                        ☀️
+                    </div>
+
+                    <div class="temperature">
+
+                        <span id="temperature">
+                            30
+                        </span>
+
+                        <span class="degree">
+                            °C
+                        </span>
+
+                    </div>
+
+                    <p id="condition">
+                        Clear Sky
+                    </p>
+
+                </div>
+
+                <div class="details">
+
+                    <div class="detail-card">
+
+                        <div class="detail-icon">
+                            🌡️
+                        </div>
+
+                        <div>
+                            <span>Feels Like</span>
+                            <strong id="feelsLike">
+                                30°C
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-card">
+
+                        <div class="detail-icon">
+                            💧
+                        </div>
+
+                        <div>
+                            <span>Humidity</span>
+                            <strong id="humidity">
+                                70%
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-card">
+
+                        <div class="detail-icon">
+                            💨
+                        </div>
+
+                        <div>
+                            <span>Wind</span>
+                            <strong id="wind">
+                                10 km/h
+                            </strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="forecast-section">
+
+                <h2>5-Day Forecast</h2>
+
+                <div
+                    id="forecast"
+                    class="forecast"
+                ></div>
+
+            </section>
+
+        </main>
+
+
+        
+        <footer>
+
+            <p>
+                Weather data powered by Open-Meteo
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
